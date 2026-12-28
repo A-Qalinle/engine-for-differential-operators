@@ -33,7 +33,7 @@ public:
     friend bool operator==(const Rational& a, const Rational& b) {
         return a.n_ == b.n_ && a.d_ == b.d_;
     }
-    friend bool operator!=(const Rational& a, const Rational& b) { return !(a==b);}
+    friend bool operator!=(const Rational& a, const Rational& b) { return !(a == b);}
 
 private:
     long long n_ = 0;
